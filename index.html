@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reforma Movimiento | Congreso Espíritu Santo</title>
+    <meta
+      name="description"
+      content="Un congreso para provocar una reforma espiritual en esta generación. 2 días · 3 jornadas · +5 sesiones. Reserva tu entrada por WhatsApp."
+    />
+    <meta name="theme-color" content="#0B0B12" />
+
+    <meta property="og:title" content="Reforma Movimiento | Congreso Espíritu Santo" />
+    <meta
+      property="og:description"
+      content="Encuentro sobrenatural: siendo llenos del Espíritu Santo. Reserva tu entrada por WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="topbar" role="banner">
+      <div class="container topbar__inner">
+        <a class="brand" href="#inicio" aria-label="Reforma Movimiento">
+          <span class="brand__mark" aria-hidden="true">RM</span>
+          <span class="brand__text">
+            <span class="brand__name">Reforma Movimiento</span>
+            <span class="brand__tag">Congreso · Espíritu Santo</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#programa">Programa</a>
+          <a href="#inscripcion">Inscripción</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <a class="btn btn--ghost" href="#programa">Ver detalles</a>
+          <a
+            class="btn btn--primary"
+            href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Comprar ahora
+          </a>
+          <button class="icon-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Encuentro sobrenatural · 2 días · 3 jornadas · +5 sesiones
+            </p>
+            <h1>Congreso Espíritu Santo</h1>
+            <p class="lead">
+              Somos un movimiento nacido para provocar una <strong>reforma espiritual</strong> en
+              el corazón de esta generación. Ven y sé lleno: activación, presencia y transformación.
+            </p>
+
+            <div class="hero__cta">
+              <a
+                class="btn btn--primary btn--lg"
+                href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Reservar por WhatsApp
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#sobre">Conocer más</a>
+            </div>
+
+            <div class="meta-cards" aria-label="Información rápida del evento">
+              <div class="meta-card">
+                <div class="meta-card__k">Fecha</div>
+                <div class="meta-card__v" id="eventDateLabel">Por confirmar</div>
+              </div>
+              <div class="meta-card">
+                <div class="meta-card__k">Ciudad</div>
+                <div class="meta-card__v" id="eventCityLabel">Por confirmar</div>
+              </div>
+              <div class="meta-card">
+                <div class="meta-card__k">Acceso</div>
+                <div class="meta-card__v">Entrada con cupos limitados</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__panel" aria-label="Panel de información y contador">
+            <div class="panel">
+              <div class="panel__top">
+                <div>
+                  <div class="panel__title">Cuenta regresiva</div>
+                  <div class="panel__subtitle">Configurable desde `script.js`</div>
+                </div>
+                <div class="badge">Reforma</div>
+              </div>
+
+              <div class="countdown" id="countdown" aria-live="polite">
+                <div class="time">
+                  <div class="time__n" data-key="days">—</div>
+                  <div class="time__l">Días</div>
+                </div>
+                <div class="time">
+                  <div class="time__n" data-key="hours">—</div>
+                  <div class="time__l">Horas</div>
+                </div>
+                <div class="time">
+                  <div class="time__n" data-key="minutes">—</div>
+                  <div class="time__l">Min</div>
+                </div>
+                <div class="time">
+                  <div class="time__n" data-key="seconds">—</div>
+                  <div class="time__l">Seg</div>
+                </div>
+              </div>
+
+              <div class="panel__divider" role="separator" aria-hidden="true"></div>
+
+              <div class="highlights">
+                <div class="highlight">
+                  <div class="highlight__n">02</div>
+                  <div class="highlight__t">DÍAS</div>
+                  <div class="highlight__d">Encuentro sobrenatural</div>
+                </div>
+                <div class="highlight">
+                  <div class="highlight__n">03</div>
+                  <div class="highlight__t">JORNADAS</div>
+                  <div class="highlight__d">Siendo llenos</div>
+                </div>
+                <div class="highlight">
+                  <div class="highlight__n">+05</div>
+                  <div class="highlight__t">SESIONES</div>
+                  <div class="highlight__d">Espíritu Santo</div>
+                </div>
+              </div>
+
+              <a
+                class="btn btn--primary btn--full"
+                href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Comprar entrada
+              </a>
+              <p class="fineprint">
+                Al abrir WhatsApp, puedes escribir tu nombre y la cantidad de entradas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container">
+          <div class="section__head">
+            <h2>¿Quiénes somos?</h2>
+            <p>
+              Somos un movimiento nacido para provocar una reforma espiritual en el corazón de esta
+              generación. Creemos que el Espíritu Santo es el agente de cambio y que, a través de
+              su presencia, hombres y mujeres son activados para transformar sus entornos.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Presencia</h3>
+              <p>Espacios de adoración y ministración con enfoque en la presencia de Dios.</p>
+            </article>
+            <article class="card">
+              <h3>Activación</h3>
+              <p>Enseñanza práctica para vivir una vida llena del Espíritu Santo.</p>
+            </article>
+            <article class="card">
+              <h3>Transformación</h3>
+              <p>Una experiencia para impactar tu familia, iglesia, ciudad y generación.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="programa">
+        <div class="container">
+          <div class="section__head">
+            <h2>Programa</h2>
+            <p>
+              Esta agenda está diseñada para ser clara y vendible. Si ya tienes horarios y ponentes,
+              los ponemos aquí en 10 minutos.
+            </p>
+          </div>
+
+          <div class="timeline" role="list">
+            <div class="timeline__item" role="listitem">
+              <div class="timeline__time">Día 1 · Mañana</div>
+              <div class="timeline__body">
+                <div class="timeline__title">Apertura + Sesión 1</div>
+                <div class="timeline__desc">Palabra, adoración y ministración.</div>
+              </div>
+            </div>
+            <div class="timeline__item" role="listitem">
+              <div class="timeline__time">Día 1 · Tarde</div>
+              <div class="timeline__body">
+                <div class="timeline__title">Sesión 2 + Activación</div>
+                <div class="timeline__desc">Dinámicas y oración guiada.</div>
+              </div>
+            </div>
+            <div class="timeline__item" role="listitem">
+              <div class="timeline__time">Día 2 · Mañana</div>
+              <div class="timeline__body">
+                <div class="timeline__title">Sesión 3</div>
+                <div class="timeline__desc">Enseñanza: vida llena del Espíritu Santo.</div>
+              </div>
+            </div>
+            <div class="timeline__item" role="listitem">
+              <div class="timeline__time">Día 2 · Tarde</div>
+              <div class="timeline__body">
+                <div class="timeline__title">Cierre + Envío</div>
+                <div class="timeline__desc">Ministración final y llamado.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-strip">
+            <div class="cta-strip__copy">
+              <div class="cta-strip__title">¿Listo para apartar tu lugar?</div>
+              <div class="cta-strip__desc">
+                Compra tu entrada por WhatsApp y recibe los siguientes pasos de inmediato.
+              </div>
+            </div>
+            <a
+              class="btn btn--primary"
+              href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Comprar ahora
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="inscripcion">
+        <div class="container">
+          <div class="section__head">
+            <h2>Inscripción (individual o grupal)</h2>
+            <p>
+              Te inscribes de manera individual o con tu grupo. Si vienes en grupo, completa los
+              datos del líder y la cantidad de personas para validar el bono.
+            </p>
+          </div>
+
+          <div class="enroll">
+            <div class="card enroll__card">
+              <h3>¿Cómo te inscribes?</h3>
+
+              <div class="choice">
+                <div class="choice__item">
+                  <span class="check" aria-hidden="true"></span>
+                  <span>Solo para mí</span>
+                </div>
+                <div class="choice__item">
+                  <span class="check" aria-hidden="true"></span>
+                  <span>Voy con mi grupo</span>
+                </div>
+              </div>
+
+              <div class="formgrid" aria-label="Datos de grupo (si aplica)">
+                <div class="field">
+                  <div class="field__label">Nombre del líder</div>
+                  <div class="field__box">__________</div>
+                </div>
+                <div class="field">
+                  <div class="field__label">Cantidad de personas</div>
+                  <div class="field__box">__________</div>
+                </div>
+              </div>
+
+              <div class="actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://wa.me/573107271001?text=Hola!%20Quiero%20inscribirme%20de%20manera%20individual%20al%20Congreso%20(Reforma%20Movimiento)."
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Inscripción individual
+                </a>
+                <a
+                  class="btn btn--ghost"
+                  href="https://wa.me/573107271001?text=Hola!%20Quiero%20inscribirme%20con%20mi%20grupo%20al%20Congreso%20(Reforma%20Movimiento).%0A%0ANombre%20del%20l%C3%ADder%3A%20%0ACantidad%20de%20personas%3A%20%0ALocalidad%20(Platino%2FVIP%2FGeneral)%3A%20%0A%0A%C2%BFAplica%20al%20bono%20l%C3%ADder%3F%20S%C3%AD%2FNo"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Inscripción grupal
+                </a>
+              </div>
+
+              <p class="fineprint">
+                Consejo: en WhatsApp escribe también la localidad (Platino/VIP/General) para calcular
+                el bono.
+              </p>
+            </div>
+
+            <div class="card enroll__card enroll__card--accent">
+              <h3>💎 BONO LÍDER REFORMA – Primera Etapa</h3>
+              <p class="muted">
+                Por cada grupo de <strong>10 personas</strong> inscritas y pagadas en la misma
+                localidad:
+              </p>
+
+              <div class="bonus">
+                <div class="bonus__row">
+                  <span class="bonus__k">Platino</span>
+                  <span class="bonus__v">$500.000</span>
+                </div>
+                <div class="bonus__row">
+                  <span class="bonus__k">VIP</span>
+                  <span class="bonus__v">$400.000</span>
+                </div>
+                <div class="bonus__row">
+                  <span class="bonus__k">General</span>
+                  <span class="bonus__v">$300.000</span>
+                </div>
+              </div>
+
+              <div class="apply">
+                <div class="apply__label">¿Tu grupo aplica al bono?</div>
+                <div class="apply__choices">
+                  <span class="chip"><span class="check check--sm" aria-hidden="true"></span> Sí</span>
+                  <span class="chip"
+                    ><span class="check check--sm" aria-hidden="true"></span> No</span
+                  >
+                </div>
+              </div>
+
+              <a
+                class="btn btn--primary btn--full"
+                href="https://wa.me/573107271001?text=Hola!%20Quiero%20validar%20si%20mi%20grupo%20aplica%20al%20BONO%20L%C3%8DDER%20REFORMA%20(Primera%20Etapa).%0A%0ANombre%20del%20l%C3%ADder%3A%20%0ACantidad%20de%20personas%3A%20%0ALocalidad%20(Platino%2FVIP%2FGeneral)%3A%20%0A%0A%C2%BFAplica%3F%20S%C3%AD%2FNo"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Validar bono por WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <h2>Preguntas frecuentes</h2>
+            <p>Resuelve dudas rápido y mejora la conversión.</p>
+          </div>
+
+          <div class="faq">
+            <details class="faq__item">
+              <summary>¿Cómo compro mi entrada?</summary>
+              <div class="faq__content">
+                Presiona “Comprar ahora” y te llevará a WhatsApp con un mensaje listo. Ahí te
+                comparten disponibilidad y medios de pago.
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary>¿Hay cupos limitados?</summary>
+              <div class="faq__content">Sí, por logística y aforo. Recomendada la compra anticipada.</div>
+            </details>
+            <details class="faq__item">
+              <summary>¿Qué debo llevar?</summary>
+              <div class="faq__content">
+                Llega con tiempo, trae tu Biblia/cuaderno y ven con expectativa. Recomendamos
+                hidratarte y usar ropa cómoda.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contacto">
+        <div class="container">
+          <div class="section__head">
+            <h2>Contacto</h2>
+            <p>
+              Si necesitas info de precios, ubicación o inscripciones de grupo, escríbenos por
+              WhatsApp.
+            </p>
+          </div>
+
+          <div class="contact">
+            <div class="card contact__card">
+              <h3>WhatsApp</h3>
+              <p>Atención para compra de entradas y preguntas.</p>
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/573107271001?text=Hola!%20Quiero%20informaci%C3%B3n%20del%20Congreso%20(Reforma%20Movimiento)."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Abrir WhatsApp
+              </a>
+              <p class="fineprint">Número: +57 310 727 1001</p>
+            </div>
+
+            <div class="card contact__card">
+              <h3>Ubicación</h3>
+              <p>
+                Deja aquí el nombre del auditorio/iglesia y dirección. También podemos incrustar un
+                mapa cuando lo tengas.
+              </p>
+              <div class="location">
+                <div class="location__row">
+                  <span class="location__k">Lugar</span>
+                  <span class="location__v" id="eventVenueLabel">Por confirmar</span>
+                </div>
+                <div class="location__row">
+                  <span class="location__k">Dirección</span>
+                  <span class="location__v" id="eventAddressLabel">Por confirmar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Reforma Movimiento</div>
+          <div class="footer__muted">Congreso Espíritu Santo</div>
+        </div>
+        <div class="footer__right">
+          <a href="#inicio">Volver arriba</a>
+          <span class="footer__sep" aria-hidden="true">·</span>
+          <a
+            href="https://reformamovimiento.com/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Sitio original"
+          >
+            Sitio original
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="wa-fab"
+      href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Comprar por WhatsApp"
+    >
+      WA
+    </a>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="mobile-menu__panel" role="dialog" aria-label="Menú">
+        <div class="mobile-menu__head">
+          <div class="mobile-menu__title">Menú</div>
+          <button class="icon-btn" id="closeMenuBtn" aria-label="Cerrar menú">✕</button>
+        </div>
+        <div class="mobile-menu__links">
+          <a href="#sobre" data-close-menu>Sobre</a>
+          <a href="#programa" data-close-menu>Programa</a>
+          <a href="#inscripcion" data-close-menu>Inscripción</a>
+          <a href="#faq" data-close-menu>FAQ</a>
+          <a href="#contacto" data-close-menu>Contacto</a>
+        </div>
+        <a
+          class="btn btn--primary btn--full"
+          href="https://wa.me/573107271001?text=Hola!%20Quiero%20comprar%20mi%20entrada%20para%20el%20Congreso%20ahora%20mismo"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Comprar ahora
+        </a>
+      </div>
+      <button class="mobile-menu__backdrop" id="menuBackdrop" aria-label="Cerrar"></button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
